@@ -166,7 +166,7 @@ manufacturer.
 
 3.  Run the below command to flash the bootloader
 
-```particle flash --local C:\DFU\bootloader.bin```
+```particle flash --serial C:\DFU\bootloader.bin```
 >
 <img src="./media/image16.png" alt="" width="600"/>
 
