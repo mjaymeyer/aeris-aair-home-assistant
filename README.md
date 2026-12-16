@@ -220,7 +220,7 @@ dfu-util -d 2b04:d006 -a 0 -s 0x080A0000:leave -D aerisFirmware.bin
 
 4.  Once the unit is back in normal mode (`particle usb list` shows it as `Photon`), update the bootloader:
 
-```particle flash --local photon-bootloader@3.3.1+lto.bin```
+```particle flash --serial photon-bootloader@3.3.1+lto.bin```
 
 5.  Verify: `particle serial inspect` should show bootloader 1100, system parts 3302 / 3302 and user part 6.
     The display then shows the setup screen described below.
