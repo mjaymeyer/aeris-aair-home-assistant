@@ -199,7 +199,7 @@ NOTE: Your device may seem to freeze (like below) when it gets to "Switching dev
 ### Mac / Linux: offline flashing (no Particle account)
 
 Tested on macOS with dfu-util 0.11 and Particle CLI 3.50 (`npm install particle-cli`). No Zadig or driver step is needed.
-Do **not** just run `particle flash --local aerisFirmware.bin` on a stock unit: on an early unit still running Device OS 0.5.0
+Do **not** just run `particle flash --serial aerisFirmware.bin` on a stock unit: on an early unit still running Device OS 0.5.0
 (mine is from 2020) it writes only the application and leaves the system firmware untouched, so the unit ends up with a blue blinking LED, a dark display and
 no `Aeris-xxxx` network. Write the Device OS system parts explicitly instead.
 
